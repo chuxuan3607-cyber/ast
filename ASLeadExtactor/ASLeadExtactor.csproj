@@ -1,0 +1,211 @@
+﻿<?xml version="1.0" encoding="utf-8"?>
+<Project ToolsVersion="15.0" xmlns="http://schemas.microsoft.com/developer/msbuild/2003">
+  <Import Project="$(MSBuildExtensionsPath)\$(MSBuildToolsVersion)\Microsoft.Common.props" Condition="Exists('$(MSBuildExtensionsPath)\$(MSBuildToolsVersion)\Microsoft.Common.props')" />
+  <PropertyGroup>
+    <Configuration Condition=" '$(Configuration)' == '' ">Debug</Configuration>
+    <Platform Condition=" '$(Platform)' == '' ">AnyCPU</Platform>
+    <ProjectGuid>{5018D222-19BB-4C6A-A8FB-D9284495E75F}</ProjectGuid>
+    <OutputType>WinExe</OutputType>
+    <RootNamespace>ASLeadExtactor</RootNamespace>
+    <AssemblyName>ASLeadExtactor</AssemblyName>
+    <TargetFrameworkVersion>v4.6.2</TargetFrameworkVersion>
+    <FileAlignment>512</FileAlignment>
+    <ApplicationManifest>app.manifest</ApplicationManifest>
+    <ApplicationIcon>ASLeadExtactor.ico</ApplicationIcon>
+    <StartupObject>ASLeadExtactor.Program</StartupObject>
+  </PropertyGroup>
+  <PropertyGroup Condition=" '$(Configuration)|$(Platform)' == 'Debug|AnyCPU' ">
+    <PlatformTarget>AnyCPU</PlatformTarget>
+    <DebugSymbols>true</DebugSymbols>
+    <DebugType>full</DebugType>
+    <Optimize>false</Optimize>
+    <OutputPath>bin\Debug\</OutputPath>
+    <DefineConstants>DEBUG;TRACE</DefineConstants>
+    <ErrorReport>prompt</ErrorReport>
+    <WarningLevel>4</WarningLevel>
+  </PropertyGroup>
+  <PropertyGroup Condition=" '$(Configuration)|$(Platform)' == 'Release|AnyCPU' ">
+    <PlatformTarget>AnyCPU</PlatformTarget>
+    <DebugType>pdbonly</DebugType>
+    <Optimize>true</Optimize>
+    <OutputPath>bin\Release\</OutputPath>
+    <DefineConstants>TRACE</DefineConstants>
+    <ErrorReport>prompt</ErrorReport>
+    <WarningLevel>4</WarningLevel>
+  </PropertyGroup>
+  <ItemGroup>
+    <Reference Include="Abot">
+      <HintPath>..\..\..\..\..\..\Program Files (x86)\Ahmad Software Technologies\Top Lead Extractor\Abot.dll</HintPath>
+    </Reference>
+    <Reference Include="CefSharp" />
+    <Reference Include="CefSharp.Core" />
+    <Reference Include="CefSharp.WinForms" />
+    <Reference Include="DocumentFormat.OpenXml">
+      <HintPath>..\..\..\..\..\..\Program Files (x86)\Ahmad Software Technologies\Top Lead Extractor\DocumentFormat.OpenXml.dll</HintPath>
+    </Reference>
+    <Reference Include="HtmlAgilityPack">
+      <HintPath>..\..\..\..\..\..\Program Files (x86)\Ahmad Software Technologies\Top Lead Extractor\HtmlAgilityPack.dll</HintPath>
+    </Reference>
+    <Reference Include="itextsharp">
+      <HintPath>..\..\..\..\..\..\Program Files (x86)\Ahmad Software Technologies\Top Lead Extractor\itextsharp.dll</HintPath>
+    </Reference>
+    <Reference Include="log4net">
+      <HintPath>..\..\..\..\..\..\Program Files (x86)\Ahmad Software Technologies\Top Lead Extractor\log4net.dll</HintPath>
+    </Reference>
+    <Reference Include="Microsoft.CSharp" />
+    <Reference Include="OSVersionInfo">
+      <HintPath>..\..\..\..\..\..\Program Files (x86)\Ahmad Software Technologies\Top Lead Extractor\OSVersionInfo.dll</HintPath>
+    </Reference>
+    <Reference Include="System" />
+    <Reference Include="System.Core" />
+    <Reference Include="System.Data" />
+    <Reference Include="System.Data.SQLite">
+      <HintPath>..\..\..\..\..\..\Program Files (x86)\Ahmad Software Technologies\Top Lead Extractor\System.Data.SQLite.dll</HintPath>
+    </Reference>
+    <Reference Include="System.Drawing" />
+    <Reference Include="System.Management" />
+    <Reference Include="System.Web" />
+    <Reference Include="System.Windows.Forms" />
+  </ItemGroup>
+  <ItemGroup>
+    <AppDesigner Include="Properties\" />
+  </ItemGroup>
+  <ItemGroup>
+    <Compile Include="About.cs">
+      <SubType>Form</SubType>
+    </Compile>
+    <Compile Include="About.Designer.cs">
+      <DependentUpon>About.cs</DependentUpon>
+    </Compile>
+    <Compile Include="AdvanceSearch.cs">
+      <SubType>Form</SubType>
+    </Compile>
+    <Compile Include="AdvanceSearch.Designer.cs">
+      <DependentUpon>AdvanceSearch.cs</DependentUpon>
+    </Compile>
+    <Compile Include="AutoSavePath.cs">
+      <SubType>Form</SubType>
+    </Compile>
+    <Compile Include="AutoSavePath.Designer.cs">
+      <DependentUpon>AutoSavePath.cs</DependentUpon>
+    </Compile>
+    <Compile Include="CustomMessageWindows.cs">
+      <SubType>Form</SubType>
+    </Compile>
+    <Compile Include="CustomMessageWindows.Designer.cs">
+      <DependentUpon>CustomMessageWindows.cs</DependentUpon>
+    </Compile>
+    <Compile Include="DBURLListSaveDlg.cs">
+      <SubType>Form</SubType>
+    </Compile>
+    <Compile Include="DBURLListSaveDlg.Designer.cs">
+      <DependentUpon>DBURLListSaveDlg.cs</DependentUpon>
+    </Compile>
+    <Compile Include="DetailBrowser.cs" />
+    <Compile Include="Encryption.cs">
+      <SubType>Form</SubType>
+    </Compile>
+    <Compile Include="Encryption.Designer.cs">
+      <DependentUpon>Encryption.cs</DependentUpon>
+    </Compile>
+    <Compile Include="ExcelExport.cs" />
+    <Compile Include="GClass1.cs" />
+    <Compile Include="GClass2.cs" />
+    <Compile Include="GClass3.cs" />
+    <Compile Include="GClass4.cs" />
+    <Compile Include="GClass5.cs" />
+    <Compile Include="GClass6.cs" />
+    <Compile Include="GEnum0.cs" />
+    <Compile Include="INIFile.cs" />
+    <Compile Include="LinkProcessorLeadLib\Crawler.cs" />
+    <Compile Include="LinkProcessorLeadLib\ICrawler.cs" />
+    <Compile Include="MatchCrawlSettings.cs" />
+    <Compile Include="MatchRegionalSettings.cs" />
+    <Compile Include="MyRequestHandler.cs" />
+    <Compile Include="NetFwTypeLib\INetFwPolicy2.cs" />
+    <Compile Include="NetFwTypeLib\INetFwRule.cs" />
+    <Compile Include="NetFwTypeLib\INetFwRules.cs" />
+    <Compile Include="NetFwTypeLib\NET_FW_ACTION_.cs" />
+    <Compile Include="NetFwTypeLib\NET_FW_RULE_DIRECTION_.cs" />
+    <Compile Include="PhoneFilters.cs">
+      <SubType>Form</SubType>
+    </Compile>
+    <Compile Include="PhoneFilters.Designer.cs">
+      <DependentUpon>PhoneFilters.cs</DependentUpon>
+    </Compile>
+    <Compile Include="PrereqDownloader.cs">
+      <SubType>Form</SubType>
+    </Compile>
+    <Compile Include="PrereqDownloader.Designer.cs">
+      <DependentUpon>PrereqDownloader.cs</DependentUpon>
+    </Compile>
+    <Compile Include="Program.cs" />
+    <Compile Include="Properties\AssemblyInfo.cs" />
+    <Compile Include="Properties\Resources.cs" />
+    <Compile Include="Properties\Settings.Designer.cs">
+      <DependentUpon>Settings.settings</DependentUpon>
+      <AutoGen>True</AutoGen>
+      <DesignTimeSharedInput>True</DesignTimeSharedInput>
+    </Compile>
+    <Compile Include="RegionalSettings.cs">
+      <SubType>Form</SubType>
+    </Compile>
+    <Compile Include="RegionalSettings.Designer.cs">
+      <DependentUpon>RegionalSettings.cs</DependentUpon>
+    </Compile>
+    <Compile Include="RustemSoft\Skater\Skater_NET_Obfuscator_1118202544645.cs" />
+    <Compile Include="SaveOptions.cs">
+      <SubType>Form</SubType>
+    </Compile>
+    <Compile Include="SaveOptions.Designer.cs">
+      <DependentUpon>SaveOptions.cs</DependentUpon>
+    </Compile>
+    <Compile Include="SearchHelp.cs">
+      <SubType>Form</SubType>
+    </Compile>
+    <Compile Include="SearchHelp.Designer.cs">
+      <DependentUpon>SearchHelp.cs</DependentUpon>
+    </Compile>
+    <Compile Include="Settings_1.cs">
+      <SubType>Form</SubType>
+    </Compile>
+    <Compile Include="Settings_1.Designer.cs">
+      <DependentUpon>Settings_1.cs</DependentUpon>
+    </Compile>
+    <Compile Include="UtilFunctions.cs" />
+    <Compile Include="WebLeadExtactor.cs">
+      <SubType>Form</SubType>
+    </Compile>
+    <Compile Include="WebLeadExtactor.Designer.cs">
+      <DependentUpon>WebLeadExtactor.cs</DependentUpon>
+    </Compile>
+  </ItemGroup>
+  <ItemGroup>
+    <EmbeddedResource Include="About.resources" />
+    <EmbeddedResource Include="AdvanceSearch.resources" />
+    <EmbeddedResource Include="AutoSavePath.resources" />
+    <EmbeddedResource Include="CustomMessageWindows.resources" />
+    <EmbeddedResource Include="DBURLListSaveDlg.resources" />
+    <EmbeddedResource Include="DetailBrowser.resources" />
+    <EmbeddedResource Include="Encryption.resources" />
+    <EmbeddedResource Include="MatchCrawlSettings.resources" />
+    <EmbeddedResource Include="MatchRegionalSettings.resources" />
+    <EmbeddedResource Include="PhoneFilters.resources" />
+    <EmbeddedResource Include="PrereqDownloader.resources" />
+    <EmbeddedResource Include="Properties\Resources.resources" />
+    <EmbeddedResource Include="RegionalSettings.resources" />
+    <EmbeddedResource Include="SaveOptions.resources" />
+    <EmbeddedResource Include="SearchHelp.resources" />
+    <EmbeddedResource Include="Settings_1.resources" />
+    <EmbeddedResource Include="WebLeadExtactor.resources" />
+  </ItemGroup>
+  <ItemGroup>
+    <None Include="app.config" />
+    <None Include="app.manifest" />
+    <None Include="Properties\Settings.settings">
+      <Generator>SettingsSingleFileGenerator</Generator>
+      <LastGenOutput>Settings.Designer.cs</LastGenOutput>
+    </None>
+  </ItemGroup>
+  <Import Project="$(MSBuildToolsPath)\Microsoft.CSharp.targets" />
+</Project>
